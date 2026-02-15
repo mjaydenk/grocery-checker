@@ -2,6 +2,7 @@ import { Image } from "expo-image";
 import { Platform, StyleSheet } from "react-native";
 
 import { ExternalLink } from "@/components/external-link";
+import { Slider } from "@/components/nativewindui/Slider";
 import { Text } from "@/components/nativewindui/Text";
 import ParallaxScrollView from "@/components/parallax-scroll-view";
 import { ThemedView } from "@/components/themed-view";
@@ -51,6 +52,7 @@ export default function TabTwoScreen() {
           web version, press <Text>w</Text> in the terminal running this
           project.
         </Text>
+        <Slider value={0.5} onValueChange={(value) => console.log(value)} />
       </Collapsible>
       <Collapsible title="Images">
         <Text>
