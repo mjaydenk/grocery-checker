@@ -37,6 +37,14 @@ export default function HomeScreen() {
         </Text>
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
+        <Link href="/(tabs)/stores" asChild>
+          <Link.Trigger>
+            <Text>View Stores</Text>
+          </Link.Trigger>
+        </Link>
+        <Text className="text-muted-foreground">
+          Tap the Stores tab or the link above to see shops.
+        </Text>
         <Link href="/modal">
           <Link.Trigger>
             <Text>Step 2: Explore</Text>
